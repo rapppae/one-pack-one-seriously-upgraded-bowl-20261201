@@ -1,0 +1,8 @@
+# One Pack, One Seriously Upgraded Bowl
+[![Bounty](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4) [![Rank](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/rapppae/one-pack-one-seriously-upgraded-bowl-20261201/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4) [![Reward](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/rapppae/one-pack-one-seriously-upgraded-bowl-20261201/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
+Entry for the make.fun bounty [One Pack, One Seriously Upgraded Bowl](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4).
+> One pack, seriously upgraded. Broth: 400 ml water, seasoning, 1 tsp soy sauce, 1 tsp sesame oil, 1/2 tsp chili flakes, squeeze of lime. Protein: 1 egg, 80 g sliced chicken or tofu. Veg: handful spinach, 2 spring onions. Topping: fried shallots, sesame seeds. Boil water on high (2 min), add noodles, cook 2 min only. Drain half the broth, stir seasoning in. Medium heat: add chicken, simmer 2 min. Add spinach 30 sec. Soft egg: boil separately 6 min, halve. Assemble: noodles, broth, chicken, spinach, egg, shallots, sesame. Variations: (1) peanut: 1 tbsp peanut butter in broth; (2) tom yum: lime leaf, extra lime, chili. Tips: never cook noodles over 2 min or they go soggy; keep broth hot so flavors stay rich; balance salt with lime, not more seasoning.
+## Run
+```sh
+python3 main.py
+```
